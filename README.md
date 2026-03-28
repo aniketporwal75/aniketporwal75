@@ -1,16 +1,46 @@
 ## Hi there 👋
+# Hi, I'm Aniket 👋
 
-<!--
-**aniketporwal75/aniketporwal75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Student  
+📍 India  
 
-Here are some ideas to get you started:
+About Me
+I am a passionate Computer Science student currently learning programming and problem-solving. I am interested in building projects, improving my coding skills, and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+Skills
+- C / C++
+- Python
+- HTML, CSS (Basic)
+- Problem Solving
+
+
+
+ Currently Learning
+- Data Structures & Algorithms  
+- Web Development  
+- Git & GitHub  
+
+
+ Goals
+- Build real-world projects  
+- Improve coding skills  
+- Get internships in tech field  
+
+
+
+ Looking For
+- Collaboration on beginner-friendly projects  
+- Learning opportunities  
+
+
+ Contact
+- Email: aniketporwal75@gmail.com 
+
+
+
+ Thanks for visiting my profile!
+
+
+
